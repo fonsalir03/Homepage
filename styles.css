@@ -1,0 +1,73 @@
+body {
+  margin: 0;
+}
+/* const */
+.header-card {
+  display: grid;
+  justify-items: center;
+  position: relative;
+}
+/* const */
+.header-blade {
+  background-color: rgb(19, 130, 173);
+
+  height: 100%;
+  width: 100%;
+
+  position: absolute;
+  z-index: -1;
+
+  clip-path: polygon(0% 0%, 0% 90%, 100% 50%, 100% 0%);
+}
+/* const */
+.header-image {
+  background-image: url(assets/portrait-small.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+
+  align-self: center;
+
+  display: flex;
+  justify-content: center;
+  align-items: end;
+}
+/* const */
+.header-image span {
+  display: block;
+}
+/* const */
+.header-image p {
+  color: white;
+  font-size: 3.2rem;
+  margin-bottom: 0;
+}
+
+.header-card-title {
+  margin-bottom: 0;
+}
+
+.header-card-text p {
+  margin: 0;
+}
+
+.socials {
+  display: flex;
+  gap: 0.5em;
+}
+
+/* mobile */
+@media (width <= 600px) {
+  .header-card {
+    grid-template-rows: repeat(5, auto);
+  }
+  .header-blade {
+    grid-row: 1 / 2;
+  }
+  .header-image {
+    height: 500px;
+    width: 300px;
+  }
+  .socials img {
+    width: 35px;
+  }
+}
