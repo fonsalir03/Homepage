@@ -15,7 +15,7 @@
                 <p class="header-name"><span>Matthew</span> <span>Davenport</span></p>
                 <div class="header-details">
                     <div class="spacer"></div>
-                    <h1 class="header-card-title">About me</h1>
+                    <h1 class="header-card-title" tabindex="1">About me</h1>
                     <div class="header-card-content">
                         <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Eveniet quae consequatur, natus aut
                             eaque
@@ -35,13 +35,13 @@
         </div>
     </header>
     <main>
-        <h1 class="main-content-header">My work</h1>
+        <h1 class="main-content-header" tabindex="0">My work</h1>
         <div class="projects-container">
 
             <div class="project">
                 <div class="project-preview"></div>
                 <div class="project-details">
-                    <span class="project-title">
+                    <span class="project-title" tabindex="0">
                         <p>Project Title</p>
                     </span>
                     <a href="https://github.com" target="_blank" class="github-link" aria-label="github profile"><img
@@ -60,7 +60,7 @@
             <div class="project">
                 <div class="project-preview"></div>
                 <div class="project-details">
-                    <span class="project-title">
+                    <span class="project-title" tabindex="0">
                         <p>Project Title</p>
                     </span>
                     <a href="https://github.com" target="_blank" class="github-link" aria-label="github profile"><img
@@ -80,7 +80,7 @@
             <div class="project">
                 <div class="project-preview"></div>
                 <div class="project-details">
-                    <span class="project-title">
+                    <span class="project-title" tabindex="0">
                         <p>Project Title</p>
                     </span>
                     <a href="https://github.com" target="_blank" class="github-link" aria-label="github profile"><img
@@ -99,7 +99,7 @@
             <div class="project">
                 <div class="project-preview"></div>
                 <div class="project-details">
-                    <span class="project-title">
+                    <span class="project-title" tabindex="0">
                         <p>Project Title</p>
                     </span>
                     <a href="https://github.com" target="_blank" class="github-link" aria-label="github profile"><img
@@ -118,7 +118,7 @@
             <div class="project">
                 <div class="project-preview"></div>
                 <div class="project-details">
-                    <span class="project-title">
+                    <span class="project-title" tabindex="0">
                         <p>Project Title</p>
                     </span>
                     <a href="https://github.com" target="_blank" class="github-link" aria-label="github profile"><img
@@ -137,7 +137,7 @@
             <div class="project">
                 <div class="project-preview"></div>
                 <div class="project-details">
-                    <span class="project-title">
+                    <span class="project-title" tabindex="0">
                         <p>Project Title</p>
                     </span>
                     <a href="https://github.com" target="_blank" class="github-link" aria-label="github profile"><img
@@ -157,11 +157,19 @@
     </main>
     <footer>
         <div class="contacts-container">
-            <h1>Contact me</h1>
-            <p>Please get in touch if you think our work could be mutually beneficial!</p>
-            <p>1234 Random Road Random Town, California 12345</p>
-            <p>555-555-5555</p>
-            <p>example.random.not.real@gmail.com</p>
+            <h1 tabindex="0">Contact me</h1>
+            <p class="footer-description">Please get in touch if you think our work could be mutually beneficial!</p>
+            <p class="address">1234 Random Road Random Town, California 12345</p>
+            <div class="contact">
+                <span class="phone">
+                    <img src="assets/phone.svg" aria-label="hidden">
+                    <p>555-555-5555</p>
+                </span>
+                <span class="email">
+                    <img src="assets/email.svg" aria-label="hidden">
+                    <p>example.random.not.real@gmail.com</p>
+                </span>
+            </div>
             <div class="socials">
                 <a href="https://github.com" target="_blank" class="github-link" aria-label="github profile"><img
                         src="assets/github.svg" aria-hidden="true"></a>
