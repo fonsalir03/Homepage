@@ -1,3 +1,33 @@
+@import url("https://fonts.googleapis.com/css2?family=Abel&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Abel&family=Bebas+Neue&display=swap");
+* {
+  font-family: "Abel";
+}
+
+.header-name span,
+h1 {
+  font-family: "Bebas Neue";
+  font-weight: 1;
+}
+
+p {
+  color: rgb(51, 51, 51);
+}
+
+.header-card-content p {
+  color: rgb(51, 51, 51);
+  font-size: 1.3rem;
+}
+
+.project-title p {
+  font-size: 1.2rem;
+  color: black;
+}
+
+footer p {
+  color: black;
+}
+
 body {
   margin: 0;
   height: 100vh;
@@ -80,7 +110,7 @@ main {
   grid-row: 1/2;
   margin-top: 1em;
   margin-bottom: 0;
-  margin-left: 10%;
+  margin-left: 10.5%;
   align-self: flex-start;
 }
 
@@ -215,7 +245,7 @@ footer {
   }
 
   .header-details {
-    height: 30vh;
+    height: 35vh;
   }
 
   .header-image {
@@ -238,7 +268,7 @@ footer {
   }
 
   .main-content-header {
-    margin-left: 4.5%;
+    margin-left: 7%;
   }
 
   footer {
@@ -315,6 +345,9 @@ footer {
     grid-row: 2/4;
     background-color: white;
     box-shadow: 3px 3px 3px grey;
+  }
+  .header-card-content p {
+    font-size: 1.5rem;
   }
 
   .spacer {
@@ -412,6 +445,9 @@ footer {
     align-self: start;
     grid-row: 2/3;
   }
+  .header-card-content p {
+    font-size: 1.8rem;
+  }
 
   header .socials {
     justify-self: end;
@@ -429,7 +465,7 @@ footer {
   }
 
   .main-content-header {
-    margin-left: 4.5%;
+    margin-left: 5.2%;
   }
 
   footer {
